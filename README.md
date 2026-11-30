@@ -1,5 +1,23 @@
 # VersaGal Digital website
 
+## November 30, 2026: VersaLedger pages (Coming soon)
+
+- Added VersaLedger, a friendly monthly budgeting app (spin-off of VersaTally), in its
+  Coral Pop look (`assets/versaledger.css`, coral and purple, light page): overview,
+  support/FAQ, privacy, and delete-account pages at `/apps/versaledger/`.
+- Assets: `assets/versaledger-app-icon.png` (512), `assets/versaledger-app-icon-180.png`,
+  and 13 screenshots in `assets/versaledger-screenshots/` (sample data).
+- Home and Apps cards (status: Coming soon, no store link yet), Apps shortcut, footer
+  links, and the four URLs in `sitemap.xml`. Catalog card styles are at the end of
+  `styles.css` (`.ledger-home-card`, `.ledger-product-card`); `styles.css?v=20261130-ledger`.
+- **When VersaLedger is on the App Store:** add the store button and update the badges on
+  Home, Apps and the overview page.
+- URLs for App Store Connect / Play Console:
+  - Marketing: https://versagaldigital.com/apps/versaledger/
+  - Support: https://versagaldigital.com/apps/versaledger/support/
+  - Privacy: https://versagaldigital.com/apps/versaledger/privacy/
+  - Delete account (Google Play): https://versagaldigital.com/apps/versaledger/delete-account/
+
 ## November 18, 2026: Wake Up tester guides
 
 - New pages `/testers/iphone/` (TestFlight: install TestFlight, ignore "Redeem", open the

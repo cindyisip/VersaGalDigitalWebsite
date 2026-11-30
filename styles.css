@@ -656,3 +656,19 @@ body.squabble-theme {
 .app-shortcuts img { width: 56px; height: 56px; border-radius: 14px; object-fit: cover; background: #fff; box-shadow: 0 6px 18px rgba(50, 28, 71, 0.14); transition: transform 160ms ease; }
 .app-shortcuts a:hover img, .app-shortcuts a:focus-visible img { transform: translateY(-2px); }
 @media (max-width: 640px) { .app-shortcuts { gap: 12px; margin-top: 26px; } .app-shortcuts a { width: 72px; font-size: .74rem; } .app-shortcuts img { width: 52px; height: 52px; } }
+
+/* VersaLedger catalog cards: Coral Pop (coral and purple) */
+.app-home-card.ledger-home-card, .product-card.ledger-product-card {
+  border-color: rgba(217, 67, 31, .26);
+  background: linear-gradient(140deg, #ffffff, #fff0e9 55%, #efeaff);
+  color: #22163a;
+}
+.app-home-card.ledger-home-card::after { background: rgba(109, 74, 255, .16); }
+.ledger-home-card h3, .ledger-product-card h2 { color: #22163a; }
+.ledger-home-card p, .ledger-product-card p { color: #5f5573; }
+.ledger-home-card .app-card-meta { color: #8a3a22; }
+.ledger-home-card .text-link, .ledger-product-card .product-links a { color: #b8381a; }
+.ledger-home-badge, .ledger-product-badge { border: 1px solid rgba(217, 67, 31, .2); background: rgba(217, 67, 31, .1); color: #b8381a; }
+.ledger-product-card .ledger-visual { background: linear-gradient(145deg, #ffe3d8, #ece7ff); }
+.ledger-product-card .ledger-visual img { width: min(50%, 150px); border-radius: 22%; box-shadow: 0 16px 40px rgba(91, 59, 232, .25); }
+.product-card.ledger-product-card .button.ledger-product-button { border-color: #d9431f; background: #d9431f; color: #ffffff; }
