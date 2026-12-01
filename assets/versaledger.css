@@ -161,3 +161,10 @@
 .ledger-gallery figure { padding: 8px; }
 .ledger-gallery figure a { border-radius: 16px; }
 @media (max-width: 560px) { .ledger-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Brand lockup like the app header: VersaLedger wordmark with the tagline under it */
+.ledger-name-stack { display: inline-flex; flex-direction: column; line-height: 1.15; }
+.ledger-wordmark { color: var(--ledger-ink); font-size: 1.35rem; font-weight: 700; letter-spacing: -.01em; }
+.ledger-wordmark span { color: var(--ledger-mint); }
+.ledger-tagline { color: var(--ledger-muted); font-size: .9rem; font-weight: 500; }
+.ledger-subnav .ledger-wordmark { font-size: 1.05rem; }
+.ledger-subnav .ledger-tagline { font-size: .78rem; }
