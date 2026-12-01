@@ -6,7 +6,9 @@
   Coral Pop look (`assets/versaledger.css`, coral and purple, light page): overview,
   support/FAQ, privacy, and delete-account pages at `/apps/versaledger/`.
 - Assets: `assets/versaledger-app-icon.png` (512), `assets/versaledger-app-icon-180.png`,
-  and 13 screenshots in `assets/versaledger-screenshots/` (sample data).
+  and screenshots in `assets/versaledger-screenshots/` (sample data). Dec 1: replaced with
+  the 9 App Store screenshots and the "Budget & Expense Tracker" header shot; share image
+  `assets/versaledger-share.jpg` (Play feature graphic).
 - Home and Apps cards (status: Coming soon, no store link yet), Apps shortcut, footer
   links, and the four URLs in `sitemap.xml`. Catalog card styles are at the end of
   `styles.css` (`.ledger-home-card`, `.ledger-product-card`); `styles.css?v=20261130-ledger`.
