@@ -1,5 +1,15 @@
 # VersaGal Digital website
 
+## December 4, 2026: Quick Split is now Quick Splitter
+
+- Renamed the app everywhere it shows on the site (Home and Apps cards, the five
+  `/apps/quicksplit/` pages, the join page and `404.html`). URL paths stay `/quicksplit`.
+- Wording now matches app build 49: "bill" is the general term and "receipt" means only a
+  scanned photo (Support "How do I split a bill?", privacy and delete-account "bills").
+- Privacy and delete-account list all four payment details people can add: Venmo, Zelle,
+  Cash App and PayPal.
+- Refreshed the app screens in `assets/quicksplit-screenshots/` from the current build.
+
 ## December 4, 2026: Quick Split pages (Coming soon)
 
 - Added Quick Split, a simple bill-splitting app (iPhone + Android), in its Indigo + Mint look
