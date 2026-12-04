@@ -1,5 +1,12 @@
 # VersaGal Digital website
 
+## December 4, 2026: Quick Splitter trips need Pro or a Trip Pass
+
+- Terms (Cindy's rule): only a Pro member or someone with a Trip Pass can create a trip; once a
+  trip exists, every bill in it is free for everyone in it, whoever adds it, for up to 3 months
+  while it's active. A Trip Pass is used when the trip is created. Other events use free bills.
+- Support FAQ, Overview pricing cards and the Privacy purchase line updated to match.
+
 ## December 4, 2026: Quick Splitter plans in the Terms, Privacy and Support
 
 - Terms of Service now cover the paid plans (Cindy's rules): 5 free bills a month (counted when
