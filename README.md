@@ -1,5 +1,11 @@
 # VersaGal Digital website
 
+## December 4, 2026: Quick Splitter Terms: every event is a trip
+
+- Matches app build 60: creating any event needs Pro or a Trip Pass, so the Terms now say every
+  event is a trip, and the 5 free bills a month are for bills outside a trip. Removed the line
+  saying dinners use free bills.
+
 ## December 4, 2026: Quick Splitter trips need Pro or a Trip Pass
 
 - Terms (Cindy's rule): only a Pro member or someone with a Trip Pass can create a trip; once a
