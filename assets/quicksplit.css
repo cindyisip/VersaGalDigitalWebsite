@@ -185,3 +185,5 @@
 }
 
 .qs-theme [hidden] { display: none !important; }
+.qs-price { margin: 0 0 8px !important; color: var(--qs-ink) !important; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; }
+.qs-note a { color: var(--qs-link); font-weight: 600; }
