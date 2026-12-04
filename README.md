@@ -1,5 +1,19 @@
 # VersaGal Digital website
 
+## December 4, 2026: Quick Splitter plans in the Terms, Privacy and Support
+
+- Terms of Service now cover the paid plans (Cindy's rules): 5 free bills a month (counted when
+  added; deleting doesn't free a slot; empty events don't count; joining, claiming and paying are
+  free), Quick Splitter Pro ($2.99/month, $19.99/year, auto-renewing, cancel in store settings),
+  the $1.99 Trip Pass (one trip, everyone in it, valid until the trip ends and at most 3 months),
+  trip limits (end date at most 3 months after start, bills only while the trip is active), what
+  happens when Pro ends (active items stay editable; archived ones view-only, can't be restored),
+  and refunds through Apple or Google.
+- Privacy Policy adds RevenueCat and purchase records; Delete account notes that deleting doesn't
+  cancel Pro and that purchase records are kept for tax.
+- Support adds four plan FAQs; the overview gets a short pricing section.
+- `quicksplit.css?v=20261205-plans` (adds `.qs-price`).
+
 ## December 4, 2026: Quick Split is now Quick Splitter
 
 - Renamed the app everywhere it shows on the site (Home and Apps cards, the five
