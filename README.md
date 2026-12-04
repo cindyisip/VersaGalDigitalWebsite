@@ -1,5 +1,31 @@
 # VersaGal Digital website
 
+## December 4, 2026: Quick Split pages (Coming soon)
+
+- Added Quick Split, a simple bill-splitting app (iPhone + Android), in its Indigo + Mint look
+  with automatic light and dark mode (`assets/quicksplit.css`, system font, weight ≤ 700):
+  overview, support/FAQ, privacy, terms and delete-account pages at `/apps/quicksplit/`.
+- Assets: `assets/quicksplit-app-icon.svg` (the Split Q), `-180.png`, `.png` (512), and real app
+  screens with sample data in `assets/quicksplit-screenshots/` (light and dark versions; the
+  page shows whichever matches the visitor's setting).
+- Invite links: `/quicksplit/join/<code>` has no file of its own, so the new site-wide `404.html`
+  sends it to `/quicksplit/join/?code=<code>`, which offers "Open in Quick Split"
+  (`quicksplit://join/<code>`, or an Android intent with a store fallback). Other missing pages
+  get a friendly "Page not found". `/quicksplit/` redirects to the overview.
+- Universal links: `.well-known/apple-app-site-association` (team G5FGS4H263, paths
+  `/quicksplit/join/*`) and `_config.yml` (so GitHub Pages publishes `.well-known`). The app
+  still needs the `applinks:versagaldigital.com` entitlement and to share https links.
+- Home and Apps cards (status: Coming soon), Apps shortcut, and the five URLs in `sitemap.xml`.
+- **When Quick Split is in the stores:** fill in `APP_STORE` / `PLAY_STORE` in
+  `quicksplit/join/index.html`, add store buttons, and update the badges. Add
+  `.well-known/assetlinks.json` with the Play signing key for Android app links.
+- URLs for App Store Connect / Play Console:
+  - Marketing: https://versagaldigital.com/apps/quicksplit/
+  - Support: https://versagaldigital.com/apps/quicksplit/support/
+  - Privacy: https://versagaldigital.com/apps/quicksplit/privacy/
+  - Terms: https://versagaldigital.com/apps/quicksplit/terms/
+  - Delete account (Google Play): https://versagaldigital.com/apps/quicksplit/delete-account/
+
 ## November 30, 2026: VersaLedger pages (Coming soon)
 
 - Added VersaLedger, a friendly monthly budgeting app (spin-off of VersaTally), in its

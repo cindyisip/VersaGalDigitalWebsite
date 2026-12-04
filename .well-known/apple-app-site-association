@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["G5FGS4H263.com.versagaldigital.quicksplit"],
+        "components": [{ "/": "/quicksplit/join/*", "comment": "Quick Split event invites" }]
+      }
+    ]
+  }
+}

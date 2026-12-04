@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Page not found | VersaGal Digital</title>
+  <meta name="description" content="Join a Quick Split event: open the invite in the Quick Split app.">
+  <link rel="canonical" href="https://versagaldigital.com/404.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Page not found | VersaGal Digital">
+  <meta property="og:description" content="Join a Quick Split event: open the invite in the Quick Split app.">
+  <meta property="og:url" content="https://versagaldigital.com/404.html">
+  <meta property="og:image" content="https://versagaldigital.com/assets/quicksplit-app-icon.png">
+  <meta property="og:image:alt" content="Quick Split app icon: a Q split into a mint half and a white half">
+  <meta name="theme-color" content="#f8f8fc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1020" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/quicksplit-app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/quicksplit-app-icon-180.png">
+  <link rel="stylesheet" href="/styles.css?v=20261130-ledger">
+  <link rel="stylesheet" href="/assets/quicksplit.css?v=20261204-qs">
+  <meta name="robots" content="noindex">
+</head>
+<body class="qs-theme">
+  <script>if (/^\/quicksplit\/join\/[A-Za-z0-9_-]{1,64}\/?$/.test(location.pathname)) document.documentElement.style.visibility = "hidden";</script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="nav" aria-label="Primary navigation"><a class="brand" href="/index.html" aria-label="VersaGal Digital home"><img src="/assets/versagal-digital-mark.png" width="46" height="46" alt=""><span>VersaGal Digital</span></a><div class="nav-links"><a href="/apps/index.html" aria-current="page">Apps</a><a href="/music/index.html">Music</a><a href="/about/index.html">About</a></div></nav></header>
+  <main id="main" class="container qs-join">
+    <section class="qs-join-card">
+      <h1>Page not found</h1>
+      <p>That page isn’t here. Try the apps page, or head home.</p>
+      <div class="qs-stores"><a class="button" href="/apps/index.html">Browse apps</a><a class="button qs-secondary" href="/index.html">VersaGal Digital home</a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><img src="/assets/versagal-digital-mark.png" width="52" height="52" alt=""><div><strong>VersaGal Digital</strong><span>Apps, music, and ideas made digital.</span></div></div><div class="footer-meta"><div class="footer-app-links"><div><strong>Quick Split</strong><a href="/apps/quicksplit/index.html">Overview</a> · <a href="/apps/quicksplit/support/index.html">Support</a> · <a href="/apps/quicksplit/privacy/index.html">Privacy</a> · <a href="/apps/quicksplit/terms/index.html">Terms</a> · <a href="/apps/quicksplit/delete-account/index.html">Delete account</a></div><div><strong>All apps</strong><a href="/apps/index.html">Browse apps</a></div></div><a class="contact-address" href="mailto:support@versagaldigital.com">support@versagaldigital.com</a><br>© 2026 VersaGal Digital</div></div></footer>
+<script>
+  // Quick Split invite links (/quicksplit/join/<code>) have no file of their own: send them to the join page.
+  (function () {
+    var m = /^\/quicksplit\/join\/([A-Za-z0-9_-]{1,64})\/?$/.exec(location.pathname);
+    if (m) location.replace('/quicksplit/join/?code=' + m[1]);
+  })();
+</script>
+</body>
+</html>
