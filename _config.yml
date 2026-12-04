@@ -1,0 +1,2 @@
+# GitHub Pages skips dot-folders by default; Apple needs /.well-known/ for Quick Split invite links.
+include: [".well-known"]
