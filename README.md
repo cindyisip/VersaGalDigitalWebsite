@@ -1,5 +1,11 @@
 # VersaGal Digital website
 
+## December 5, 2026: Quick Splitter Terms: free limits may change
+
+- Terms: new section #free-limits. VersaGal Digital may change how many free bills a month and free
+  events an account gets, at its discretion. Bills and events already created, and Pro or Event Pass
+  purchases already made, are not affected.
+
 ## December 5, 2026: Quick Splitter first 3 events free
 
 - Terms (#events, #event-pass, effective December 5, 2026), Support FAQ and the Overview pricing cards:
