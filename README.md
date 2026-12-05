@@ -1,5 +1,13 @@
 # VersaGal Digital website
 
+## December 5, 2026: Quick Splitter privacy: crash reports and "how did you hear about us?"
+
+- Privacy (effective December 5, 2026): crash reports through Sentry (error, screen, app version,
+  phone model; no name, email, account ID, IP, typed text or invite links), Sentry added to
+  service providers, the optional "how did you hear about us?" answer at sign-up (source only,
+  private, deleted with the account), and totals per source added to "How we use information".
+  Matches Quick Splitter build 70.
+
 ## December 5, 2026: Quick Splitter Terms: free limits may change
 
 - Terms: new section #free-limits. VersaGal Digital may change how many free bills a month and free
