@@ -1,5 +1,14 @@
 # VersaGal Digital website
 
+## Quick Splitter on the App Store (merge on release day)
+
+- Overview: "On the App Store" badge, "Get it on the App Store" buttons in the hero and the closing
+  section, "Free on iPhone. Android coming soon.", meta/og descriptions, and Apple's Smart App
+  Banner (`apple-itunes-app`, app id 6843194037).
+- Apps page and home page: Quick Splitter badge and button now point to the App Store.
+- Invite page (/quicksplit/join/): iPhone visitors without the app get "Get it on the App Store";
+  Smart App Banner added.
+
 ## December 5, 2026: Quick Splitter Terms: free limits may change
 
 - Terms: new section #free-limits. VersaGal Digital may change how many free bills a month and free
