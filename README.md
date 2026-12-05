@@ -1,5 +1,11 @@
 # VersaGal Digital website
 
+## December 5, 2026: Quick Splitter first 3 events free
+
+- Terms (#events, #event-pass, effective December 5, 2026), Support FAQ and the Overview pricing cards:
+  every account creates its first 3 events for free; they count when created (deleting or archiving
+  one doesn't give it back) and follow the 3-month rule. An Event Pass is for events after those 3.
+
 ## December 5, 2026: Quick Splitter screenshots with headlines
 
 - The Overview's screens section now shows the 8 App Store screenshots (real app screens with
