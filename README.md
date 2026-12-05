@@ -1,5 +1,12 @@
 # VersaGal Digital website
 
+## December 4, 2026: Quick Splitter "Trip Pass" is now "Event Pass"
+
+- Cindy renamed the Trip Pass to Event Pass, and every event is gated (the event type is only
+  for display). Terms now talk about events instead of trips (section "Events", anchor
+  `#event-pass`), with the same rules: Pro or an Event Pass to create an event, bills in it free
+  for everyone, up to 3 months while active. Support, Privacy and the pricing cards match.
+
 ## December 4, 2026: Quick Splitter Terms: every event is a trip
 
 - Matches app build 60: creating any event needs Pro or a Trip Pass, so the Terms now say every
