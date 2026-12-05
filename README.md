@@ -1,5 +1,12 @@
 # VersaGal Digital website
 
+## December 5, 2026: Quick Splitter screenshots with headlines
+
+- The Overview's screens section now shows the 8 App Store screenshots (real app screens with
+  sample data and a short headline each: split fast, tap what you had, one tab for the trip,
+  fewest payments, scan or type, invite later, any occasion, dark mode), in
+  `assets/quicksplit-store/`. The hero phone still uses the plain light/dark Home screen.
+
 ## December 4, 2026: Quick Splitter "Trip Pass" is now "Event Pass"
 
 - Cindy renamed the Trip Pass to Event Pass, and every event is gated (the event type is only
