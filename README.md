@@ -12,6 +12,15 @@
 - Quick Splitter Overview: badge "Free beta open", "Join the iPhone beta" in the hero and closing
   section, status line "Free iPhone beta on TestFlight now. Android test opening soon."
 
+## December 6, 2026: Quick Splitter invite links show a picture in Messages
+
+- New `assets/quicksplit-invite-og.jpg` (1200×630, indigo + mint: "You're invited to split the bill"
+  beside a bill where friends tap what they had). The join page now carries og:/twitter: title,
+  description and this image.
+- From app build 86, invite links are `/quicksplit/join/?code=<code>`: GitHub Pages answers that with
+  the real join page (HTTP 200) instead of the 404 page, so Messages builds the preview. The page
+  already read `?code=`; the AASA `/quicksplit/join/*` pattern covers it.
+
 ## December 6, 2026: Quick Splitter invite page leads with getting the app
 
 - `/quicksplit/join/`: the main button is now **Get Quick Splitter (iPhone beta)** (TestFlight;
