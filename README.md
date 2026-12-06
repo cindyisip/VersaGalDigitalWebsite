@@ -1,5 +1,21 @@
 # VersaGal Digital website
 
+## December 6, 2026: Quick Splitter-only Android test page
+
+- New `/quicksplit/android/`: one card with three buttons (join the tester group, become a tester,
+  install), the 14-day ask, and an iPhone beta link. Quick Splitter app invites (build 92) and the
+  join page on Android phones point here, so testers don't have to read past the other apps.
+- New `/quicksplit/get/`: the one link at the end of every app invite (build 92+). iPhones go to the
+  TestFlight beta (App Store once live), Androids to `/quicksplit/android/` (Google Play once live),
+  computers see both buttons. It reads the store switches from quick-split-dev
+  (`rpc store_status`, publishable key, 1.5 s timeout, then beta links), so launch day needs no
+  website change. Its preview card is the app icon with "Join the Quick Splitter beta": change the
+  og: title after launch.
+- A "Google is still reviewing the test" note (`#and-wait`) sits above the steps: remove it once the
+  Play closed test is approved.
+- Android Tester Guide: the Quick Splitter card now has the real opt-in and install links plus a link
+  to the short page. Home, Apps and the Quick Splitter overview link "Join the Android test" to it.
+
 ## December 6, 2026: Quick Splitter invite links open the Android app
 
 - New `/.well-known/assetlinks.json` with Quick Splitter's Google Play app-signing certificate

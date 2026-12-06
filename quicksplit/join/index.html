@@ -52,6 +52,7 @@
     var APP_STORE = '';
     var PLAY_STORE = '';
     var TESTFLIGHT = 'https://testflight.apple.com/join/USkWRHb4';
+    var ANDROID_TEST = '/quicksplit/android/';
     var params = new URLSearchParams(location.search);
     var m = /\/quicksplit\/join\/([A-Za-z0-9_-]{1,64})\/?$/.exec(location.pathname);
     var code = params.get('code') || (m && m[1]) || '';
@@ -63,6 +64,7 @@
     // Get the app: App Store / Play once live, the iPhone beta before that.
     if (android) {
       if (PLAY_STORE) { get.href = PLAY_STORE; get.textContent = 'Get it on Google Play'; }
+      else { get.href = ANDROID_TEST; get.textContent = 'Get Quick Splitter (Android test)'; }
     } else if (APP_STORE) {
       get.href = APP_STORE; get.textContent = 'Get it on the App Store';
     } else {
