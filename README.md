@@ -1,5 +1,17 @@
 # VersaGal Digital website
 
+## December 6, 2026: Quick Splitter first, with beta buttons
+
+- Home and Apps pages: Quick Splitter is now the first app, in a wide Indigo + Mint featured card
+  (light and dark, `assets/quicksplit-featured.css`) with "Join the iPhone beta" (public TestFlight
+  link https://testflight.apple.com/join/USkWRHb4) and "Join the Android test" (opens the Android
+  tester guide at `#quicksplit`). Quick Splitter is also first in the Apps page shortcuts.
+- Tester guides: Quick Splitter added to the iPhone guide (TestFlight button and "What to try") and
+  the Android guide ("Android test opening soon": join the tester group now). When the Play test is
+  open, swap that note for a `play.google.com/apps/testing/com.versagaldigital.quicksplit` button.
+- Quick Splitter Overview: badge "Free beta open", "Join the iPhone beta" in the hero and closing
+  section, status line "Free iPhone beta on TestFlight now. Android test opening soon."
+
 ## December 6, 2026: Quick Splitter invite links show a picture in Messages
 
 - New `assets/quicksplit-invite-og.jpg` (1200×630, indigo + mint: "You're invited to split the bill"
