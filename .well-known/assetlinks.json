@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.versagaldigital.quicksplit",
+      "sha256_cert_fingerprints": [
+        "05:13:C6:E4:87:E7:2C:42:D9:E0:30:F1:56:F7:DA:9E:F1:BC:09:5A:43:DE:1F:4C:6E:DD:43:A7:D9:E9:26:88"
+      ]
+    }
+  }
+]

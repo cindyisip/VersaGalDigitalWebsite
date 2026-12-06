@@ -1,5 +1,11 @@
 # VersaGal Digital website
 
+## December 6, 2026: Quick Splitter invite links open the Android app
+
+- New `/.well-known/assetlinks.json` with Quick Splitter's Google Play app-signing certificate
+  (SHA-256 `05:13:C6:…:26:88`), so Android verifies the app and opens `/quicksplit/join/` invite links
+  in Quick Splitter instead of the browser. `_config.yml` already publishes `.well-known/`.
+
 ## December 6, 2026: Quick Splitter first, with beta buttons
 
 - Home and Apps pages: Quick Splitter is now the first app, in a wide Indigo + Mint featured card
