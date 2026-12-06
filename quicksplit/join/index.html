@@ -34,15 +34,18 @@
         <a class="button qs-secondary" id="app-store" href="/apps/quicksplit/index.html" hidden>Get it on the App Store</a>
         <a class="button qs-secondary" id="play-store" href="/apps/quicksplit/index.html" hidden>Get it on Google Play</a>
         <a class="button qs-secondary" id="get-app" href="/apps/quicksplit/index.html">Don’t have Quick Splitter yet?</a>
+        <a class="button qs-secondary" id="beta" href="https://testflight.apple.com/join/USkWRHb4" hidden>Get the iPhone beta (TestFlight)</a>
       </div>
-      <p class="qs-join-help">Installed it just now? Come back and tap <strong>Open in Quick Splitter</strong>. Invite code <span class="qs-code" id="code">…</span></p>
+      <p class="qs-join-help">Have the app, or installed it just now? Tap <strong>Open in Quick Splitter</strong>. Invite code <span class="qs-code" id="code">…</span></p>
     </section>
   </main>
   <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><img src="/assets/versagal-digital-mark.png" width="52" height="52" alt=""><div><strong>VersaGal Digital</strong><span>Apps, music, and ideas made digital.</span></div></div><div class="footer-meta"><div class="footer-app-links"><div><strong>Quick Splitter</strong><a href="/apps/quicksplit/index.html">Overview</a> · <a href="/apps/quicksplit/support/index.html">Support</a> · <a href="/apps/quicksplit/privacy/index.html">Privacy</a> · <a href="/apps/quicksplit/terms/index.html">Terms</a> · <a href="/apps/quicksplit/delete-account/index.html">Delete account</a></div><div><strong>All apps</strong><a href="/apps/index.html">Browse apps</a></div></div><a class="contact-address" href="mailto:support@versagaldigital.com">support@versagaldigital.com</a><br>© 2026 VersaGal Digital</div></div></footer>
 <script>
   (function () {
     // Store links: fill these in once Quick Splitter is live in each store.
+    // Until the App Store listing is live, iPhones get the public TestFlight beta.
     var APP_STORE = '';
+    var TESTFLIGHT = 'https://testflight.apple.com/join/USkWRHb4';
     var PLAY_STORE = '';
     var params = new URLSearchParams(location.search);
     var m = /\/quicksplit\/join\/([A-Za-z0-9_-]{1,64})\/?$/.exec(location.pathname);
@@ -66,6 +69,9 @@
     if (store) {
       var el = document.getElementById(android ? 'play-store' : 'app-store');
       el.href = store; el.hidden = false;
+      document.getElementById('get-app').hidden = true;
+    } else if (!android && TESTFLIGHT) {
+      document.getElementById('beta').hidden = false;
       document.getElementById('get-app').hidden = true;
     }
   })();
