@@ -1,5 +1,14 @@
 # VersaGal Digital website
 
+## Quick Splitter on the App Store (merge on release day)
+
+- Overview: "On the App Store" badge, "Get it on the App Store" in the hero and closing section
+  (replacing the TestFlight beta buttons), status line and meta/og descriptions, and Apple's Smart
+  App Banner (`apple-itunes-app`, app id 6843194037). Android test buttons unchanged.
+- Home and Apps featured cards: badge "On the App Store", iPhone button goes to the App Store.
+- Invite page (/quicksplit/join/): APP_STORE filled in, so iPhones get the App Store instead of
+  the beta; Smart App Banner added.
+
 ## December 6, 2026: Quick Splitter first, with beta buttons
 
 - Home and Apps pages: Quick Splitter is now the first app, in a wide Indigo + Mint featured card
