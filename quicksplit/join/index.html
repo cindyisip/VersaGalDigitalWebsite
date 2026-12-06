@@ -18,7 +18,7 @@
   <link rel="icon" href="/assets/quicksplit-app-icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/quicksplit-app-icon-180.png">
   <link rel="stylesheet" href="/styles.css?v=20261130-ledger">
-  <link rel="stylesheet" href="/assets/quicksplit.css?v=20261205-plans">
+  <link rel="stylesheet" href="/assets/quicksplit.css?v=20261206-join">
   <meta name="robots" content="noindex">
 </head>
 <body class="qs-theme">
@@ -28,46 +28,55 @@
     <section class="qs-join-card" aria-labelledby="join-title">
       <a class="qs-lockup" href="/apps/quicksplit/index.html"><img src="/assets/quicksplit-app-icon.svg" width="72" height="72" alt=""></a>
       <h1 id="join-title">You’re invited to split the bill</h1>
-      <p id="join-line">Open this invite in Quick Splitter to join the event and tap what you had.</p>
-      <a class="button" id="open-app" href="quicksplit://join/">Open in Quick Splitter</a>
-      <div class="qs-stores" id="stores">
-        <a class="button qs-secondary" id="app-store" href="/apps/quicksplit/index.html" hidden>Get it on the App Store</a>
-        <a class="button qs-secondary" id="play-store" href="/apps/quicksplit/index.html" hidden>Get it on Google Play</a>
-        <a class="button qs-secondary" id="get-app" href="/apps/quicksplit/index.html">Don’t have Quick Splitter yet?</a>
+      <p id="join-line">Join the event in Quick Splitter and tap what you had.</p>
+      <a class="button" id="get" href="/apps/quicksplit/index.html">Get Quick Splitter</a>
+      <div class="qs-have-app" id="have-app">
+        <p class="qs-join-help">Already have the app?</p>
+        <a class="button qs-secondary" id="open-app" href="quicksplit://join/">Open the invite in the app</a>
       </div>
-      <p class="qs-join-help">Installed it just now? Come back and tap <strong>Open in Quick Splitter</strong>. Invite code <span class="qs-code" id="code">…</span></p>
+      <p class="qs-join-help" id="after">Installed it just now? Come back here and tap <strong>Open the invite in the app</strong>. Invite code <span class="qs-code" id="code">…</span></p>
     </section>
   </main>
   <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><img src="/assets/versagal-digital-mark.png" width="52" height="52" alt=""><div><strong>VersaGal Digital</strong><span>Apps, music, and ideas made digital.</span></div></div><div class="footer-meta"><div class="footer-app-links"><div><strong>Quick Splitter</strong><a href="/apps/quicksplit/index.html">Overview</a> · <a href="/apps/quicksplit/support/index.html">Support</a> · <a href="/apps/quicksplit/privacy/index.html">Privacy</a> · <a href="/apps/quicksplit/terms/index.html">Terms</a> · <a href="/apps/quicksplit/delete-account/index.html">Delete account</a></div><div><strong>All apps</strong><a href="/apps/index.html">Browse apps</a></div></div><a class="contact-address" href="mailto:support@versagaldigital.com">support@versagaldigital.com</a><br>© 2026 VersaGal Digital</div></div></footer>
 <script>
   (function () {
     // Store links: fill these in once Quick Splitter is live in each store.
+    // Until the App Store listing is live, iPhones get the public TestFlight beta.
     var APP_STORE = '';
     var PLAY_STORE = '';
+    var TESTFLIGHT = 'https://testflight.apple.com/join/USkWRHb4';
     var params = new URLSearchParams(location.search);
     var m = /\/quicksplit\/join\/([A-Za-z0-9_-]{1,64})\/?$/.exec(location.pathname);
     var code = params.get('code') || (m && m[1]) || '';
     if (!/^[A-Za-z0-9_-]{1,64}$/.test(code)) code = '';
+    var get = document.getElementById('get');
     var open = document.getElementById('open-app');
+    var android = /Android/i.test(navigator.userAgent);
+
+    // Get the app: App Store / Play once live, the iPhone beta before that.
+    if (android) {
+      if (PLAY_STORE) { get.href = PLAY_STORE; get.textContent = 'Get it on Google Play'; }
+    } else if (APP_STORE) {
+      get.href = APP_STORE; get.textContent = 'Get it on the App Store';
+    } else {
+      get.href = TESTFLIGHT; get.textContent = 'Get Quick Splitter (iPhone beta)';
+    }
+
     if (!code) {
       document.getElementById('join-title').textContent = 'This invite link looks incomplete';
       document.getElementById('join-line').textContent = 'Ask your friend to send the link again, or open the event from inside Quick Splitter.';
-      open.hidden = true;
-      document.querySelector('.qs-join-help').hidden = true;
+      document.getElementById('have-app').hidden = true;
+      document.getElementById('after').hidden = true;
       return;
     }
     document.getElementById('code').textContent = code;
-    var android = /Android/i.test(navigator.userAgent);
+    // The app's own link. On iPhone, Safari shows "address is invalid" if the app isn't installed,
+    // so it is only the "Already have the app?" option, never the main button.
+    // Android's intent link falls back to the store page instead of an error.
     var fallback = PLAY_STORE || (location.origin + '/apps/quicksplit/');
     open.href = android
       ? 'intent://join/' + code + '#Intent;scheme=quicksplit;package=com.versagaldigital.quicksplit;S.browser_fallback_url=' + encodeURIComponent(fallback) + ';end'
       : 'quicksplit://join/' + code;
-    var store = android ? PLAY_STORE : APP_STORE;
-    if (store) {
-      var el = document.getElementById(android ? 'play-store' : 'app-store');
-      el.href = store; el.hidden = false;
-      document.getElementById('get-app').hidden = true;
-    }
   })();
 </script>
 </body>

@@ -189,3 +189,7 @@
 .qs-theme [hidden] { display: none !important; }
 .qs-price { margin: 0 0 8px !important; color: var(--qs-ink) !important; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; }
 .qs-note a { color: var(--qs-link); font-weight: 600; }
+
+/* Invite page: "Already have the app?" sits under the main get-the-app button. */
+.qs-theme .qs-have-app { display: flex; flex-direction: column; align-items: stretch; gap: 8px; margin-top: 12px; }
+.qs-theme .qs-have-app .qs-join-help { margin: 8px 0 0 !important; }

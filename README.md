@@ -12,6 +12,23 @@
 - Quick Splitter Overview: badge "Free beta open", "Join the iPhone beta" in the hero and closing
   section, status line "Free iPhone beta on TestFlight now. Android test opening soon."
 
+## December 6, 2026: Quick Splitter invite page leads with getting the app
+
+- `/quicksplit/join/`: the main button is now **Get Quick Splitter (iPhone beta)** (TestFlight;
+  App Store / Google Play once `APP_STORE` / `PLAY_STORE` are set). Opening the app moved under
+  "Already have the app?" as **Open the invite in the app**, because on an iPhone without the app
+  Safari answers the app link with "address is invalid". People with the app normally skip this page
+  (iOS opens the app); they land here from Gmail/Yahoo in-app browsers or a link pasted into Safari.
+  quicksplit.css cache tag bumped to 20261206-join.
+
+## December 6, 2026: Quick Splitter invite page links the TestFlight beta
+
+- `/quicksplit/join/`: on iPhone, the "get the app" button is now **Get the iPhone beta (TestFlight)**
+  (public link testflight.apple.com/join/USkWRHb4) until the App Store listing is live; it used to
+  point at the overview page, whose App Store link doesn't open yet. Set `APP_STORE` in the page's
+  script at launch and the App Store button replaces it. Help line now reads "Have the app, or
+  installed it just now? Tap Open in Quick Splitter." Matches Quick Splitter build 85.
+
 ## December 5, 2026: Quick Splitter privacy: crash reports and "how did you hear about us?"
 
 - Privacy (effective December 5, 2026): crash reports through Sentry (error, screen, app version,
