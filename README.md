@@ -1,5 +1,14 @@
 # VersaGal Digital website
 
+## December 6, 2026: Quick Splitter invite page leads with getting the app
+
+- `/quicksplit/join/`: the main button is now **Get Quick Splitter (iPhone beta)** (TestFlight;
+  App Store / Google Play once `APP_STORE` / `PLAY_STORE` are set). Opening the app moved under
+  "Already have the app?" as **Open the invite in the app**, because on an iPhone without the app
+  Safari answers the app link with "address is invalid". People with the app normally skip this page
+  (iOS opens the app); they land here from Gmail/Yahoo in-app browsers or a link pasted into Safari.
+  quicksplit.css cache tag bumped to 20261206-join.
+
 ## December 6, 2026: Quick Splitter invite page links the TestFlight beta
 
 - `/quicksplit/join/`: on iPhone, the "get the app" button is now **Get the iPhone beta (TestFlight)**
