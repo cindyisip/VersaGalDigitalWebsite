@@ -1,5 +1,13 @@
 # VersaGal Digital website
 
+## December 6, 2026: Quick Splitter invite page links the TestFlight beta
+
+- `/quicksplit/join/`: on iPhone, the "get the app" button is now **Get the iPhone beta (TestFlight)**
+  (public link testflight.apple.com/join/USkWRHb4) until the App Store listing is live; it used to
+  point at the overview page, whose App Store link doesn't open yet. Set `APP_STORE` in the page's
+  script at launch and the App Store button replaces it. Help line now reads "Have the app, or
+  installed it just now? Tap Open in Quick Splitter." Matches Quick Splitter build 85.
+
 ## December 5, 2026: Quick Splitter privacy: crash reports and "how did you hear about us?"
 
 - Privacy (effective December 5, 2026): crash reports through Sentry (error, screen, app version,
