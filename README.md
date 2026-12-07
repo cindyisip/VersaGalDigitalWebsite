@@ -1,5 +1,10 @@
 # VersaGal Digital website
 
+## December 7, 2026: Quick Splitter Android test is open
+
+- Google approved the Quick Splitter closed test. Removed the "Google is still reviewing" note from
+  `/quicksplit/android/`, and the Android Tester Guide and Quick Splitter overview now say the test is open.
+
 ## December 7, 2026: VersaLedger invite links
 
 - New `/versaledger/get/`: the one link at the end of every VersaLedger share and invite (app build
