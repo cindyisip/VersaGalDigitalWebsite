@@ -5,6 +5,22 @@
 - Google approved the Quick Splitter closed test. Removed the "Google is still reviewing" note from
   `/quicksplit/android/`, and the Android Tester Guide and Quick Splitter overview now say the test is open.
 
+## December 7, 2026: VersaLedger invite links
+
+- New `/versaledger/get/`: the one link at the end of every VersaLedger share and invite (app build
+  103+, studio how-to "share and invite with one smart link"). Reads the store switches from
+  versaledger-dev (`rpc store_status`, publishable key, 1.5 s timeout). iPhone/Android links are
+  empty until the public TestFlight link and Android test page exist, so the buttons say "coming
+  soon" instead of going nowhere. **To do:** fill in `TESTFLIGHT` and `ANDROID_TEST` (and
+  `APP_STORE` at launch) in `versaledger/get/index.html`.
+- New `/versaledger/join/?code=…`: shared-budget invite page. "Open the invite in the app"
+  (`versaledger://join/<code>`, Android intent with a fallback to `/versaledger/get/`), the code to
+  type in Profile › Share your budget, and a "Get VersaLedger" link. `404.html` now also forwards
+  `/versaledger/join/<code>`.
+- `.well-known/apple-app-site-association`: VersaLedger (`/versaledger/join/*`). The app still needs
+  the Associated Domains capability; `assetlinks.json` waits for the Play app-signing SHA-256.
+- Join card styles at the end of `assets/versaledger.css` (`.vl-join*`, `?v=4`).
+
 ## December 6, 2026: Quick Splitter-only Android test page
 
 - New `/quicksplit/android/`: one card with three buttons (join the tester group, become a tester,

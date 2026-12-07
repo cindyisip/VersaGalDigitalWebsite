@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Get VersaLedger</title>
+  <meta name="description" content="A friendly budget that never needs your bank login. On iPhone and Android.">
+  <link rel="canonical" href="https://versagaldigital.com/versaledger/get/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VersaLedger">
+  <meta property="og:title" content="Get VersaLedger">
+  <meta property="og:description" content="A friendly budget that never needs your bank login. On iPhone and Android.">
+  <meta property="og:url" content="https://versagaldigital.com/versaledger/get/">
+  <meta property="og:image" content="https://versagaldigital.com/assets/versaledger-app-icon.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="VersaLedger app icon">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Get VersaLedger">
+  <meta name="twitter:description" content="A friendly budget that never needs your bank login. On iPhone and Android.">
+  <meta name="twitter:image" content="https://versagaldigital.com/assets/versaledger-app-icon.png">
+  <link rel="icon" href="/assets/versaledger-app-icon-180.png">
+  <link rel="apple-touch-icon" href="/assets/versaledger-app-icon-180.png">
+  <link rel="stylesheet" href="/styles.css?v=20261130-ledger">
+  <link rel="stylesheet" href="/assets/versaledger.css?v=4">
+  <meta name="robots" content="noindex">
+</head>
+<body class="ledger-theme">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="nav" aria-label="Primary navigation"><a class="brand" href="/index.html" aria-label="VersaGal Digital home"><img src="/assets/versagal-digital-mark.png" width="46" height="46" alt=""><span>VersaGal Digital</span></a><div class="nav-links"><a href="/apps/index.html" aria-current="page">Apps</a><a href="/music/index.html">Music</a><a href="/about/index.html">About</a></div></nav></header>
+  <main id="main" class="container vl-join">
+    <section class="vl-join-card" aria-labelledby="get-title">
+      <a class="vl-lockup" href="/apps/versaledger/index.html"><img src="/assets/versaledger-app-icon.png" width="72" height="72" alt=""></a>
+      <h1 id="get-title">Get VersaLedger</h1>
+      <p id="get-line">Opening the right download for your phone…</p>
+      <a class="button ledger-button" id="ios" href="/apps/versaledger/index.html">iPhone</a>
+      <a class="button ledger-secondary" id="android" href="/apps/versaledger/index.html">Android</a>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><img src="/assets/versagal-digital-mark.png" width="52" height="52" alt=""><div><strong>VersaGal Digital</strong><span>Apps, music, and ideas made digital.</span></div></div><div class="footer-meta"><div class="footer-app-links"><div><strong>VersaLedger</strong><a href="/apps/versaledger/index.html">Overview</a> · <a href="/apps/versaledger/support/index.html">Support</a> · <a href="/apps/versaledger/privacy/index.html">Privacy</a> · <a href="/apps/versaledger/delete-account/index.html">Delete account</a></div><div><strong>All apps</strong><a href="/apps/index.html">Browse apps</a></div></div><a class="contact-address" href="mailto:support@versagaldigital.com">support@versagaldigital.com</a><br>© 2026 VersaGal Digital</div></div></footer>
+<script>
+  (function () {
+    // The one link at the end of every VersaLedger share and invite (app build 103+).
+    // Store links. Before launch: the public TestFlight beta and an Android test page, once Cindy makes them.
+    // Empty = "coming soon" (no dead link). After launch: flip private.store_status in versaledger-dev;
+    // this page reads it through rpc store_status, so no website change is needed.
+    var TESTFLIGHT = '';
+    var APP_STORE = '';
+    var ANDROID_TEST = '';
+    var PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.versagaldigital.versaledger';
+    var API = 'https://dgnhaffsoupbluqfkvaz.supabase.co/rest/v1/rpc/store_status';
+    var KEY = 'sb_publishable_5kqp9whY4P_al0OhkH4pjA_mlGeyC4b';
+    var ua = navigator.userAgent;
+    var android = /Android/i.test(ua);
+    var apple = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+    function links(s) {
+      var ios = s && s.app_store_live === true && APP_STORE ? APP_STORE : TESTFLIGHT;
+      var and = s && s.play_live === true ? PLAY_STORE : ANDROID_TEST;
+      return { ios: ios, android: and, iosLive: !!(s && s.app_store_live), androidLive: !!(s && s.play_live) };
+    }
+    function storeStatus(cb) {
+      var done = false;
+      var finish = function (s) { if (!done) { done = true; cb(s); } };
+      setTimeout(function () { finish(null); }, 1500);
+      try {
+        fetch(API, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json' }, body: '{}' })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(finish, function () { finish(null); });
+      } catch (e) { finish(null); }
+    }
+    storeStatus(function (s) {
+      var l = links(s);
+      var ios = document.getElementById('ios');
+      var and = document.getElementById('android');
+      var line = document.getElementById('get-line');
+      ios.textContent = l.ios ? (l.iosLive ? 'Get it on the App Store' : 'iPhone: join the beta') : 'iPhone: coming soon';
+      and.textContent = l.android ? (l.androidLive ? 'Get it on Google Play' : 'Android: join the test') : 'Android: coming soon';
+      if (l.ios) ios.href = l.ios; else ios.setAttribute('aria-disabled', 'true');
+      if (l.android) and.href = l.android; else and.setAttribute('aria-disabled', 'true');
+      if (apple && l.ios) return location.replace(l.ios);
+      if (android && l.android) return location.replace(l.android);
+      line.textContent = (apple && !l.ios) || (android && !l.android)
+        ? 'VersaLedger is almost ready for your phone. Check back soon.'
+        : 'A friendly budget that never needs your bank login. Pick your phone:';
+    });
+  })();
+</script>
+</body>
+</html>
