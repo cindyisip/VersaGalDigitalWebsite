@@ -4,6 +4,10 @@
       {
         "appIDs": ["G5FGS4H263.com.versagaldigital.quicksplit"],
         "components": [{ "/": "/quicksplit/join/*", "comment": "Quick Split event invites" }]
+      },
+      {
+        "appIDs": ["G5FGS4H263.com.versagaldigital.versaledger"],
+        "components": [{ "/": "/versaledger/join/*", "comment": "VersaLedger shared-budget invites" }]
       }
     ]
   }

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>You’re invited to a VersaLedger budget</title>
+  <meta name="description" content="Someone shared their budget with you on VersaLedger. Open the invite in the app.">
+  <link rel="canonical" href="https://versagaldigital.com/versaledger/join/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VersaLedger">
+  <meta property="og:title" content="You’re invited to a VersaLedger budget">
+  <meta property="og:description" content="Someone shared their budget with you on VersaLedger. Open the invite in the app.">
+  <meta property="og:url" content="https://versagaldigital.com/versaledger/join/">
+  <meta property="og:image" content="https://versagaldigital.com/assets/versaledger-app-icon.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="VersaLedger app icon">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="You’re invited to a VersaLedger budget">
+  <meta name="twitter:description" content="Someone shared their budget with you on VersaLedger. Open the invite in the app.">
+  <meta name="twitter:image" content="https://versagaldigital.com/assets/versaledger-app-icon.png">
+  <link rel="icon" href="/assets/versaledger-app-icon-180.png">
+  <link rel="apple-touch-icon" href="/assets/versaledger-app-icon-180.png">
+  <link rel="stylesheet" href="/styles.css?v=20261130-ledger">
+  <link rel="stylesheet" href="/assets/versaledger.css?v=4">
+  <meta name="robots" content="noindex">
+</head>
+<body class="ledger-theme">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="nav" aria-label="Primary navigation"><a class="brand" href="/index.html" aria-label="VersaGal Digital home"><img src="/assets/versagal-digital-mark.png" width="46" height="46" alt=""><span>VersaGal Digital</span></a><div class="nav-links"><a href="/apps/index.html" aria-current="page">Apps</a><a href="/music/index.html">Music</a><a href="/about/index.html">About</a></div></nav></header>
+  <main id="main" class="container vl-join">
+    <section class="vl-join-card" aria-labelledby="join-title">
+      <a class="vl-lockup" href="/apps/versaledger/index.html"><img src="/assets/versaledger-app-icon.png" width="72" height="72" alt=""></a>
+      <h1 id="join-title">You’re invited to a shared budget</h1>
+      <p id="join-line">Open the invite in VersaLedger to join.</p>
+      <a class="button ledger-button" id="open-app" href="versaledger://join/">Open the invite in the app</a>
+      <p class="vl-join-help" id="code-line">Or type the code in Profile › Share your budget: <span class="vl-code" id="code">…</span></p>
+      <p class="vl-join-help">No app yet? <a id="get" href="/versaledger/get/">Get VersaLedger</a>, sign in, then come back and tap Open.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><img src="/assets/versagal-digital-mark.png" width="52" height="52" alt=""><div><strong>VersaGal Digital</strong><span>Apps, music, and ideas made digital.</span></div></div><div class="footer-meta"><div class="footer-app-links"><div><strong>VersaLedger</strong><a href="/apps/versaledger/index.html">Overview</a> · <a href="/apps/versaledger/support/index.html">Support</a> · <a href="/apps/versaledger/privacy/index.html">Privacy</a> · <a href="/apps/versaledger/delete-account/index.html">Delete account</a></div><div><strong>All apps</strong><a href="/apps/index.html">Browse apps</a></div></div><a class="contact-address" href="mailto:support@versagaldigital.com">support@versagaldigital.com</a><br>© 2026 VersaGal Digital</div></div></footer>
+<script>
+  (function () {
+    var params = new URLSearchParams(location.search);
+    var m = /\/versaledger\/join\/([A-Za-z0-9_-]{1,64})\/?$/.exec(location.pathname);
+    var code = (params.get('code') || (m && m[1]) || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (!/^[A-Z0-9]{8}$/.test(code)) {
+      document.getElementById('join-title').textContent = 'This invite link looks incomplete';
+      document.getElementById('join-line').textContent = 'Ask for the link again, or type the code in VersaLedger: Profile › Share your budget.';
+      document.getElementById('open-app').hidden = true;
+      document.getElementById('code-line').hidden = true;
+      return;
+    }
+    document.getElementById('code').textContent = code.slice(0, 4) + '-' + code.slice(4);
+    // The app's own link. With universal links set up, the https link opens the app before this page shows.
+    // On iPhone without the app, Safari says "address is invalid", so this page explains the code too.
+    // Android's intent link falls back to the get page instead of an error.
+    var android = /Android/i.test(navigator.userAgent);
+    var fallback = location.origin + '/versaledger/get/';
+    document.getElementById('open-app').href = android
+      ? 'intent://join/' + code + '#Intent;scheme=versaledger;package=com.versagaldigital.versaledger;S.browser_fallback_url=' + encodeURIComponent(fallback) + ';end'
+      : 'versaledger://join/' + code;
+  })();
+</script>
+</body>
+</html>
