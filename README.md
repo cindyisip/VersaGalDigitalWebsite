@@ -1,5 +1,14 @@
 # VersaGal Digital website
 
+## December 7, 2026: Studio docs folder (not published)
+
+- New `_docs/` folder for studio-wide guides. GitHub Pages skips folders that start with `_`, so these
+  are not on versagaldigital.com (still visible on GitHub, since this repo is public).
+- `_docs/ui-and-implementation-guidelines.md`: shared UI rules (ⓘ help, ⋮ card menus, collapsed
+  sections, Refresh and Share icons on top, action banners) for every app.
+- `_docs/how-to/share-invite-smart-link.md`: how Quick Splitter's one smart link sends iPhones and
+  Androids to the right test or store page, and how to add it to another app.
+
 ## December 6, 2026: Quick Splitter-only Android test page
 
 - New `/quicksplit/android/`: one card with three buttons (join the tester group, become a tester,
