@@ -168,3 +168,16 @@
 .ledger-tagline { color: var(--ledger-muted); font-size: .9rem; font-weight: 500; }
 .ledger-subnav .ledger-wordmark { font-size: 1.05rem; }
 .ledger-subnav .ledger-tagline { font-size: .78rem; }
+
+/* Invite pages: /versaledger/get/ and /versaledger/join/ (Dec 7, 2026; copied from Quick Splitter's join card). */
+.vl-join { min-height: calc(100vh - 77px); display: grid; place-items: center; padding: 40px 0 70px; }
+.vl-join-card { width: min(100%, 440px); padding: 34px 28px; border: 1px solid var(--ledger-line); border-radius: 30px; background: #fff; box-shadow: var(--shadow); text-align: center; display: flex; flex-direction: column; gap: 10px; }
+.vl-lockup { display: inline-flex; justify-content: center; margin-bottom: 10px; }
+.vl-lockup img { width: 72px; height: 72px; border-radius: 22.5%; }
+.vl-join-card h1 { margin: 0; font-size: 2rem; line-height: 1.15; }
+.vl-join-card p { margin: 0 0 12px; color: var(--ledger-muted); }
+.vl-join-card .button { width: 100%; }
+.vl-join-card .button[aria-disabled="true"] { opacity: 0.55; pointer-events: none; }
+.vl-join-help { margin-top: 8px !important; font-size: 0.9rem; }
+.vl-join-help a { color: var(--ledger-green); font-weight: 600; }
+.vl-code { display: inline-block; padding: 2px 8px; border-radius: 8px; background: #ffe3d8; color: var(--ledger-ink); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; }
