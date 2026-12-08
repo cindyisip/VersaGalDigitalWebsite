@@ -1,5 +1,12 @@
 # VersaGal Digital website
 
+## December 8, 2026: VersaLedger iPhone beta link
+
+- `/versaledger/get/`: filled in `TESTFLIGHT` with the public TestFlight link
+  (https://testflight.apple.com/join/d8CSMeA2, "Friends & Family" group, up to 100 testers), so
+  iPhone visitors see "iPhone: join the beta". `ANDROID_TEST` stays empty ("Android: coming soon")
+  until the Google Play test link is ready.
+
 ## December 7, 2026: Quick Splitter Android test is open
 
 - Google approved the Quick Splitter closed test. Removed the "Google is still reviewing" note from
