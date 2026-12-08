@@ -4,8 +4,10 @@
 
 - `/versaledger/get/`: filled in `TESTFLIGHT` with the public TestFlight link
   (https://testflight.apple.com/join/d8CSMeA2, "Friends & Family" group, up to 100 testers), so
-  iPhone visitors see "iPhone: join the beta". `ANDROID_TEST` stays empty ("Android: coming soon")
-  until the Google Play test link is ready.
+  iPhone visitors see "iPhone: join the beta".
+- Filled in `ANDROID_TEST` with the Play closed-test opt-in link
+  (https://play.google.com/apps/testing/com.versagaldigital.versaledger), so Android visitors see
+  "Android: join the test". It works only after Google approves the closed test.
 
 ## December 7, 2026: Quick Splitter Android test is open
 
