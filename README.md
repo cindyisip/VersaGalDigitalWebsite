@@ -1,5 +1,20 @@
 # VersaGal Digital website
 
+## December 8, 2026: VersaTally one smart link
+
+- New `/versatally/get/`: the one link at the end of every VersaTally share (studio how-to "share and
+  invite with one smart link"; app build 307+). iPhones go to the public TestFlight beta
+  (`Jb7X78Dp`, App Store id6837045146 once live), Androids to `/versatally/android/` (Google Play
+  once live), computers see both buttons. It reads the store switches from versatally-dev
+  (`rpc store_status`, publishable key, 1.5 s timeout, then beta links); until that function exists
+  in versatally-dev the beta links are used. Preview card: the app icon with "Join the VersaTally
+  beta" (change the og: title after launch).
+- New `/versatally/android/`: three steps (join the tester group, become a tester, install), the
+  14-day ask, free Unlimited for testers, and the iPhone beta link.
+- New `assets/versatally-app-icon.png` (512) and `-180.png` for preview cards and home-screen icons.
+- Both pages use the join-card layout from `assets/quicksplit.css` with VersaTally's navy/mint
+  colors (`.qs-theme.vt-get`, inline).
+
 ## December 7, 2026: Quick Splitter Android test is open
 
 - Google approved the Quick Splitter closed test. Removed the "Google is still reviewing" note from
