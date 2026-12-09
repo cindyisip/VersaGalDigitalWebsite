@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Join the VersaTally beta</title>
+  <meta name="description" content="Shared expenses for Trips, Households and everyday bills. Free beta on iPhone and Android.">
+  <link rel="canonical" href="https://versagaldigital.com/versatally/get/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VersaTally">
+  <meta property="og:title" content="Join the VersaTally beta">
+  <meta property="og:description" content="Shared expenses for Trips, Households and everyday bills. Free beta on iPhone and Android.">
+  <meta property="og:url" content="https://versagaldigital.com/versatally/get/">
+  <meta property="og:image" content="https://versagaldigital.com/assets/versatally-app-icon.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="VersaTally app icon">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Join the VersaTally beta">
+  <meta name="twitter:description" content="Shared expenses for Trips, Households and everyday bills. Free beta on iPhone and Android.">
+  <meta name="twitter:image" content="https://versagaldigital.com/assets/versatally-app-icon.png">
+  <meta name="theme-color" content="#f8f8fc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1020" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/versatally-app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/versatally-app-icon-180.png">
+  <link rel="stylesheet" href="/styles.css?v=20261130-ledger">
+  <link rel="stylesheet" href="/assets/quicksplit.css?v=20261206-join">
+  <meta name="robots" content="noindex">
+  <style>
+    /* VersaTally colors on the shared join-card layout (quicksplit.css). */
+    .qs-theme.vt-get { --qs-primary: #0d172a; --qs-on-primary: #ffffff; --qs-link: #047857; --qs-mint: #10b981; --qs-on-mint: #062b24; --qs-tint: #e6f6ef; --qs-band: #0d172a; }
+    @media (prefers-color-scheme: dark) { .qs-theme.vt-get { --qs-primary: #10b981; --qs-on-primary: #062b24; --qs-link: #6ee7b7; --qs-tint: #10302a; --qs-band: #10b981; } }
+  </style>
+</head>
+<body class="qs-theme vt-get">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="nav" aria-label="Primary navigation"><a class="brand" href="/index.html" aria-label="VersaGal Digital home"><img src="/assets/versagal-digital-mark.png" width="46" height="46" alt=""><span>VersaGal Digital</span></a><div class="nav-links"><a href="/apps/index.html" aria-current="page">Apps</a><a href="/music/index.html">Music</a><a href="/about/index.html">About</a></div></nav></header>
+  <main id="main" class="container qs-join">
+    <section class="qs-join-card" aria-labelledby="get-title">
+      <a class="qs-lockup" href="/apps/versatally/index.html"><img src="/assets/versatally-app-icon.svg" width="72" height="72" alt=""></a>
+      <h1 id="get-title">Get VersaTally</h1>
+      <p id="get-line">Opening the right download for your phone…</p>
+      <a class="button" id="ios" href="https://testflight.apple.com/join/Jb7X78Dp">iPhone: join the beta</a>
+      <p></p>
+      <a class="button qs-secondary" id="android" href="/versatally/android/">Android: join the test</a>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><img src="/assets/versagal-digital-mark.png" width="52" height="52" alt=""><div><strong>VersaGal Digital</strong><span>Apps, music, and ideas made digital.</span></div></div><div class="footer-meta"><div class="footer-app-links"><div><strong>VersaTally</strong><a href="/apps/versatally/index.html">Overview</a> · <a href="/apps/versatally/support/index.html">Support</a> · <a href="/apps/versatally/privacy/index.html">Privacy</a> · <a href="/apps/versatally/terms/index.html">Terms</a> · <a href="/apps/versatally/delete-account/index.html">Delete account</a></div><div><strong>All apps</strong><a href="/apps/index.html">Browse apps</a></div></div><a class="contact-address" href="mailto:support@versagaldigital.com">support@versagaldigital.com</a><br>© 2026 VersaGal Digital</div></div></footer>
+<script>
+  (function () {
+    // VersaTally's one link at the end of every share (app build 307+). Sends iPhones and Androids to the right place.
+    // Before launch: iPhone -> TestFlight beta, Android -> the VersaTally Android test page.
+    // After launch: flip the store switches in the database (private.store_status in versatally-dev);
+    // this page reads them through rpc store_status, so no website change is needed. Until that function exists the request fails and the beta links are used.
+    var TESTFLIGHT = 'https://testflight.apple.com/join/Jb7X78Dp';
+    var APP_STORE = 'https://apps.apple.com/app/id6837045146';
+    var ANDROID_TEST = '/versatally/android/';
+    var PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.versagal.versatally';
+    var API = 'https://qdzoznvyeodbigtfumzq.supabase.co/rest/v1/rpc/store_status';
+    var KEY = 'sb_publishable_xwuAbFOs9b_TJfrU7V7wKQ_BkSC4PUz';
+    var ua = navigator.userAgent;
+    var android = /Android/i.test(ua);
+    var apple = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+    var ios = document.getElementById('ios');
+    var and = document.getElementById('android');
+    var done = false;
+    function go(s) {
+      if (done) return;
+      done = true;
+      var iosUrl = s && s.app_store_live === true ? APP_STORE : TESTFLIGHT;
+      var andUrl = s && s.play_live === true ? PLAY_STORE : ANDROID_TEST;
+      ios.href = iosUrl; and.href = andUrl;
+      if (s && s.app_store_live === true) ios.textContent = 'Get it on the App Store';
+      if (s && s.play_live === true) and.textContent = 'Get it on Google Play';
+      if (apple) location.replace(iosUrl);
+      else if (android) location.replace(andUrl);
+      else document.getElementById('get-line').textContent = 'Shared expenses for Trips, Households and everyday bills. Pick your phone:';
+    }
+    var timer = setTimeout(function () { go(null); }, 1500);
+    try {
+      fetch(API, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json' }, body: '{}' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (s) { clearTimeout(timer); go(s); }, function () { clearTimeout(timer); go(null); });
+    } catch (e) { clearTimeout(timer); go(null); }
+  })();
+</script>
+</body>
+</html>
