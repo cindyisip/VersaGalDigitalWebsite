@@ -1,5 +1,11 @@
 # VersaGal Digital website
 
+## December 9, 2026: Quick Splitter screenshots match build 104
+
+- Refreshed the 8 screenshots in `assets/quicksplit-store/` (same headlines) so they show the
+  current app: Share on the event, the step-by-step New event, "Where was it?" on Split a bill,
+  "Find a Splitter by email" on Who's coming, and the folded Claim items section opened.
+
 ## December 8, 2026: VersaLedger iPhone beta link
 
 - `/versaledger/get/`: filled in `TESTFLIGHT` with the public TestFlight link
