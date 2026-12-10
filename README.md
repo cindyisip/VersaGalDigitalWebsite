@@ -10,6 +10,10 @@
   friends anytime; Claim items and How it works now say items can be claimed later.
 - Support FAQ: the split-a-bill answer follows the guided steps; new answers for several payers and
   adding a bill with unclaimed items; events answer explains the 3-step Create an event.
+- Terms (effective date now December 9, 2026) and Support match the app rule from December 9: after the 3
+  free events, an event can still be created without Pro or an Event Pass while you have free bills
+  left that month. It isn't unlocked, so its bills count toward the free bills of whoever adds them.
+  Only unlocked events (free, Pro or Event Pass) have free bills for everyone.
 
 ## December 8, 2026: VersaLedger iPhone beta link
 
