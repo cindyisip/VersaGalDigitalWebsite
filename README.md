@@ -1,5 +1,16 @@
 # VersaGal Digital website
 
+## December 9, 2026: Quick Splitter pages match build 104
+
+- Overview gallery (`assets/quicksplit-store/*.webp`) now shows the 8 App Store screenshots made from
+  build 104 (Share button, step-by-step New event, "Where was it?", Find a Splitter by email, folded
+  Claim items). Hero phone (`assets/quicksplit-screenshots/home-*.webp`, also on the home page and
+  Apps page) re-shot from build 104. Image links carry `?v=104` so browsers fetch the new files.
+- Overview features: new cards for Step by step (guided bill and event), Several payers and Add
+  friends anytime; Claim items and How it works now say items can be claimed later.
+- Support FAQ: the split-a-bill answer follows the guided steps; new answers for several payers and
+  adding a bill with unclaimed items; events answer explains the 3-step Create an event.
+
 ## December 8, 2026: VersaLedger iPhone beta link
 
 - `/versaledger/get/`: filled in `TESTFLIGHT` with the public TestFlight link
