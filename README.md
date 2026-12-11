@@ -1,5 +1,15 @@
 # VersaGal Digital website
 
+## December 11, 2026: VersaTally Android tester page
+
+- New `/versatally/android/` (same 3 steps as `/quicksplit/android/` and `/versaledger/android/`): join the
+  tester Google Group (versagal-wakeup-testers), Become a tester (com.versagal.versatally), Install. iPhone
+  users get the App Store link.
+- VersaTally "Join the Android test" buttons (Home, Apps, VersaTally overview) now open that page instead of
+  the full Android Tester Guide.
+- Android Tester Guide: VersaTally and VersaLedger rows link their short guides (`.wu-guide-app p` style in
+  styles.css).
+
 ## December 11, 2026: VersaLedger Android tester page
 
 - New `/versaledger/android/` (same 3 steps as `/quicksplit/android/`): join the tester Google Group
