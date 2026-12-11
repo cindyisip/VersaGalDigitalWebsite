@@ -35,8 +35,8 @@
       <h1 id="join-title">You’re invited to a shared budget</h1>
       <p id="join-line">Open the invite in VersaLedger to join.</p>
       <a class="button ledger-button" id="open-app" href="versaledger://join/">Open the invite in the app</a>
-      <p class="vl-join-help" id="code-line">Or type the code in Profile › Share your budget: <span class="vl-code" id="code">…</span></p>
-      <p class="vl-join-help">No app yet? <a id="get" href="/versaledger/get/">Get VersaLedger</a>, sign in, then come back and tap Open.</p>
+      <p class="vl-join-help" id="code-line">Or type the code in the app: <span class="vl-code" id="code">…</span></p>
+      <p class="vl-join-help">No app yet? <a id="get" href="/versaledger/get/">Get VersaLedger</a> and sign in. On the first screen, tap “Invited to someone’s budget? Enter your code”. Already using it? Profile › Share your budget › Join someone’s budget.</p>
     </section>
   </main>
   <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><img src="/assets/versagal-digital-mark.png" width="52" height="52" alt=""><div><strong>VersaGal Digital</strong><span>Apps, music, and ideas made digital.</span></div></div><div class="footer-meta"><div class="footer-app-links"><div><strong>VersaLedger</strong><a href="/apps/versaledger/index.html">Overview</a> · <a href="/apps/versaledger/support/index.html">Support</a> · <a href="/apps/versaledger/privacy/index.html">Privacy</a> · <a href="/apps/versaledger/delete-account/index.html">Delete account</a></div><div><strong>All apps</strong><a href="/apps/index.html">Browse apps</a></div></div><a class="contact-address" href="mailto:support@versagaldigital.com">support@versagaldigital.com</a><br>© 2026 VersaGal Digital</div></div></footer>
@@ -47,7 +47,7 @@
     var code = (params.get('code') || (m && m[1]) || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
     if (!/^[A-Z0-9]{8}$/.test(code)) {
       document.getElementById('join-title').textContent = 'This invite link looks incomplete';
-      document.getElementById('join-line').textContent = 'Ask for the link again, or type the code in VersaLedger: Profile › Share your budget.';
+      document.getElementById('join-line').textContent = 'Ask for the link again, or type the code in VersaLedger: Profile › Share your budget › Join someone’s budget.';
       document.getElementById('open-app').hidden = true;
       document.getElementById('code-line').hidden = true;
       return;

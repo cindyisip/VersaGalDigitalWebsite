@@ -11,6 +11,28 @@
   iPhones to the App Store. Android is unchanged (closed test until Google Play launches).
 - The iPhone Tester Guide still has its Quick Splitter TestFlight section for beta testers.
 
+## December 11, 2026: VersaLedger pages match app build 159
+
+- Overview: badges say iPhone and iPad (build 157 supports iPad). Features rewritten for the current app:
+  budgeting styles, budget buckets, Budget Buddy, Budget together (partner invite code), bill calendar
+  and pay that logs itself, one pot of income, feature switches. Gallery replaced by
+  the 8 App Store screenshots from build 156 (`assets/versaledger-screenshots/*.webp?v=157`); old
+  Nov 30 shots removed. Hero re-cut from the new home shot. Still "Coming soon", no App Store link
+  (iOS 1.0.0 is in Apple review).
+- Support FAQ: budgeting styles, how money moves, buckets, Budget Buddy, feature switches, and five
+  sharing answers (invite code, 1/7/30 days, joining from the first screen or Profile, Full access vs
+  View only, one budget at a time). Card payment and trip answers follow the one-income-pool rules.
+- Privacy (effective December 11, 2026): a partner you invite can see your budget; you see when they
+  last opened it; Budget Buddy runs on the device; a saved scanned receipt's photo is attached to the
+  expense and stored privately (the app does this; the old text said photos were never uploaded).
+- Delete account: what happens to a shared budget; receipt photos listed.
+- `/versaledger/join/`: how to enter the code on the first screen or in Profile › Share your budget ›
+  Join someone's budget.
+- Home and Apps cards: iPhone and iPad, Budget Buddy, partner sharing.
+- "Coming soon" badges replaced by "Beta open · iPhone, iPad & Android" on Home, Apps and the overview,
+  with "Join the beta" buttons to `/versaledger/get/` (TestFlight or the Play test by phone). No App Store
+  link yet.
+
 ## December 9, 2026: Quick Splitter pages match build 104
 
 - Overview gallery (`assets/quicksplit-store/*.webp`) now shows the 8 App Store screenshots made from
