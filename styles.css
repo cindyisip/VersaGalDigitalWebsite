@@ -646,6 +646,7 @@ body.squabble-theme {
 .wu-guide-app-head { display: flex; align-items: center; gap: 12px; color: var(--plum-900); font-weight: 780; }
 .wu-guide-app-head img { width: 48px; height: 48px; border-radius: 12px; }
 .wu-guide-app .button { width: 100%; color: var(--white); text-align: center; padding-block: 10px; }
+.wu-guide-app p { margin: 0; color: var(--muted); font-size: .92rem; }
 .wu-guide-warn { margin: 22px 0; padding: 18px 22px; border-left: 4px solid #c2410c; border-radius: 0 14px 14px 0; background: #fff4ec; }
 .wu-guide-switch { margin-top: 14px; font-size: .95rem; }
 @media (max-width: 820px) { .wu-guide-apps { grid-template-columns: 1fr; } }
