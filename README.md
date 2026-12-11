@@ -1,5 +1,14 @@
 # VersaGal Digital website
 
+## December 11, 2026: VersaLedger Android tester page
+
+- New `/versaledger/android/` (same 3 steps as `/quicksplit/android/`): join the tester Google Group
+  (versagal-wakeup-testers, one group for all apps), Become a tester, Install. The Play opt-in link alone
+  showed "not available" to anyone outside the group.
+- `/versaledger/get/`: `ANDROID_TEST` now points to `/versaledger/android/`, so every VersaLedger invite
+  and "Join the beta" button on Android goes through the group first.
+- Android Tester Guide (`/testers/android/`): VersaLedger added to the app list.
+
 ## December 11, 2026: VersaLedger pages match app build 159
 
 - Overview: badges say iPhone and iPad (build 157 supports iPad). Features rewritten for the current app:
