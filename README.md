@@ -18,6 +18,9 @@
 - `/versaledger/join/`: how to enter the code on the first screen or in Profile › Share your budget ›
   Join someone's budget.
 - Home and Apps cards: iPhone and iPad, Budget Buddy, partner sharing.
+- "Coming soon" badges replaced by "Beta open · iPhone, iPad & Android" on Home, Apps and the overview,
+  with "Join the beta" buttons to `/versaledger/get/` (TestFlight or the Play test by phone). No App Store
+  link yet.
 
 ## December 9, 2026: Quick Splitter pages match build 104
 
