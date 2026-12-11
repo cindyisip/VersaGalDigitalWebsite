@@ -1,5 +1,14 @@
 # VersaGal Digital website
 
+## December 11, 2026: Android tester pages for every app in the Play test
+
+- New `/wakeupverse/android/`, `/wakeupwords/android/` and `/versasquabbleduo/android/`, the same 3 steps as
+  `/quicksplit/android/` (join versagal-wakeup-testers, Become a tester, Install), in each app's colors, with
+  its App Store link for iPhone.
+- Every "Join the Android test" button for those apps (Home, Apps, app pages, Squabble Duo support) now opens
+  its short page. The Android Tester Guide rows link them too.
+- VersaLive Poker has no Android test on the site yet, so it has no page.
+
 ## December 11, 2026: VersaTally Android tester page
 
 - New `/versatally/android/` (same 3 steps as `/quicksplit/android/` and `/versaledger/android/`): join the
