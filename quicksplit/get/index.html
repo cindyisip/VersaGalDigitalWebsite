@@ -36,7 +36,7 @@
       <a class="qs-lockup" href="/apps/quicksplit/index.html"><img src="/assets/quicksplit-app-icon.svg" width="72" height="72" alt=""></a>
       <h1 id="get-title">Get Quick Splitter</h1>
       <p id="get-line">Opening the right download for your phone…</p>
-      <a class="button" id="ios" href="https://testflight.apple.com/join/USkWRHb4">iPhone: join the beta</a>
+      <a class="button" id="ios" href="https://apps.apple.com/app/id6843194037">iPhone: get it on the App Store</a>
       <p></p>
       <a class="button qs-secondary" id="android" href="/quicksplit/android/">Android: join the test</a>
     </section>
@@ -45,10 +45,9 @@
 <script>
   (function () {
     // One link for every invite (app build 92+). Sends iPhones and Androids to the right place.
-    // Before launch: iPhone -> TestFlight beta, Android -> the Quick Splitter Android test page.
-    // After launch: flip the store switches in the database (private.store_status in quick-split-dev);
-    // this page reads them through rpc store_status, so no website change is needed.
-    var TESTFLIGHT = 'https://testflight.apple.com/join/USkWRHb4';
+    // iPhone: the App Store (live since Dec 10 2026), always. Android: the test page until Google Play
+    // launches; then flip play_live in the database (private.store_status in quick-split-dev),
+    // which this page reads through rpc store_status, so no website change is needed.
     var APP_STORE = 'https://apps.apple.com/app/id6843194037';
     var ANDROID_TEST = '/quicksplit/android/';
     var PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.versagaldigital.quicksplit';
@@ -63,10 +62,9 @@
     function go(s) {
       if (done) return;
       done = true;
-      var iosUrl = s && s.app_store_live === true ? APP_STORE : TESTFLIGHT;
+      var iosUrl = APP_STORE;
       var andUrl = s && s.play_live === true ? PLAY_STORE : ANDROID_TEST;
       ios.href = iosUrl; and.href = andUrl;
-      if (s && s.app_store_live === true) ios.textContent = 'Get it on the App Store';
       if (s && s.play_live === true) and.textContent = 'Get it on Google Play';
       if (apple) location.replace(iosUrl);
       else if (android) location.replace(andUrl);

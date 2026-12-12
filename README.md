@@ -1,5 +1,16 @@
 # VersaGal Digital website
 
+## December 11, 2026: Quick Splitter is on the App Store
+
+- Apple released Quick Splitter 1.0.0 on December 10. Every Quick Splitter iPhone button now says
+  "Get it on the App Store" and opens https://apps.apple.com/app/id6843194037 instead of the
+  TestFlight beta: home page and Apps page featured card (badge now "On the App Store · Android
+  test open", tester-guide link swapped for Support), the overview hero, closing call to action and
+  page description, and the "On iPhone?" line on `/quicksplit/android/`.
+- Invite pages: `/quicksplit/join/` has `APP_STORE` filled in, and `/quicksplit/get/` always sends
+  iPhones to the App Store. Android is unchanged (closed test until Google Play launches).
+- The iPhone Tester Guide still has its Quick Splitter TestFlight section for beta testers.
+
 ## December 11, 2026: Android tester pages for every app in the Play test
 
 - New `/wakeupverse/android/`, `/wakeupwords/android/` and `/versasquabbleduo/android/`, the same 3 steps as
