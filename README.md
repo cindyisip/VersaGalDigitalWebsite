@@ -1,5 +1,25 @@
 # VersaGal Digital website
 
+## December 12, 2026: VersaLink Keeper Android beta and test guide
+
+- New `/versalink/android/`, the same 3 steps as `/versaledger/android/` (join versagal-wakeup-testers,
+  Become a tester for com.versagaldigital.versalink, Install), in VersaLink's plum colors, with the App Store
+  link (https://apps.apple.com/us/app/versalink-keeper/id6814263200) for iPhone.
+- Badges now say "On the App Store · Android beta open" on Home, Apps and the VersaLink overview. Every
+  VersaLink "Join the Android test" button (Home, Apps, overview hero and closing section) opens the new page.
+  iPhone buttons all say "Get it on the App Store".
+- Overview: "What's new in version 2.0" became "Share a link straight to Keeper", covering iPhone and Android
+  sharing; notes that previews work for http:// sites, backups move between iPhone and Android, and App Store
+  and Google Play unlocks are separate.
+- Support: Android sharing (saved straight to the library, duplicate check), pinning Keeper in Android's share
+  menu, restoring a Google Play purchase, Android device info for support emails.
+- Privacy (effective December 12, 2026): covers Android and Google Play test versions, Google Play Billing,
+  Android preview fetching and 7-day cache, Android backup (recovery copies excluded), the single internet
+  permission, no accounts to delete, Clear storage.
+- Android Tester Guide: VersaLink Keeper added to the app list, what to try, and purchases.
+- No delete-account page: VersaLink has no accounts (like Wake Up Verse, Wake Up Words and Squabble Duo); the
+  privacy policy's Retention section explains how to delete data.
+
 ## December 11, 2026: Quick Splitter is on the App Store
 
 - Apple released Quick Splitter 1.0.0 on December 10. Every Quick Splitter iPhone button now says
