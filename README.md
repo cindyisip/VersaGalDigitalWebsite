@@ -11,6 +11,34 @@
   iPhones to the App Store. Android is unchanged (closed test until Google Play launches).
 - The iPhone Tester Guide still has its Quick Splitter TestFlight section for beta testers.
 
+## December 11, 2026: Android tester pages for every app in the Play test
+
+- New `/wakeupverse/android/`, `/wakeupwords/android/` and `/versasquabbleduo/android/`, the same 3 steps as
+  `/quicksplit/android/` (join versagal-wakeup-testers, Become a tester, Install), in each app's colors, with
+  its App Store link for iPhone.
+- Every "Join the Android test" button for those apps (Home, Apps, app pages, Squabble Duo support) now opens
+  its short page. The Android Tester Guide rows link them too.
+- VersaLive Poker has no Android test on the site yet, so it has no page.
+
+## December 11, 2026: VersaTally Android tester page
+
+- New `/versatally/android/` (same 3 steps as `/quicksplit/android/` and `/versaledger/android/`): join the
+  tester Google Group (versagal-wakeup-testers), Become a tester (com.versagal.versatally), Install. iPhone
+  users get the App Store link.
+- VersaTally "Join the Android test" buttons (Home, Apps, VersaTally overview) now open that page instead of
+  the full Android Tester Guide.
+- Android Tester Guide: VersaTally and VersaLedger rows link their short guides (`.wu-guide-app p` style in
+  styles.css).
+
+## December 11, 2026: VersaLedger Android tester page
+
+- New `/versaledger/android/` (same 3 steps as `/quicksplit/android/`): join the tester Google Group
+  (versagal-wakeup-testers, one group for all apps), Become a tester, Install. The Play opt-in link alone
+  showed "not available" to anyone outside the group.
+- `/versaledger/get/`: `ANDROID_TEST` now points to `/versaledger/android/`, so every VersaLedger invite
+  and "Join the beta" button on Android goes through the group first.
+- Android Tester Guide (`/testers/android/`): VersaLedger added to the app list.
+
 ## December 11, 2026: VersaLedger pages match app build 159
 
 - Overview: badges say iPhone and iPad (build 157 supports iPad). Features rewritten for the current app:
