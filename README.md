@@ -17,6 +17,8 @@
   Android preview fetching and 7-day cache, Android backup (recovery copies excluded), the single internet
   permission, no accounts to delete, Clear storage.
 - Android Tester Guide: VersaLink Keeper added to the app list, what to try, and purchases.
+- Matches the other Android apps: overview status line links the step-by-step guide, Support's contact card
+  has App Store and "Join the Android test" buttons, the Apps card lists Android, and About mentions Android.
 - No delete-account page: VersaLink has no accounts (like Wake Up Verse, Wake Up Words and Squabble Duo); the
   privacy policy's Retention section explains how to delete data.
 
