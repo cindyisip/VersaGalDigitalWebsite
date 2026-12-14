@@ -1,5 +1,12 @@
 # VersaGal Digital website
 
+## December 14, 2026: Tester group links open the group's About page
+
+- Every "Join the tester group" button (Quick Splitter, VersaLedger, VersaLink, VersaTally, Versa Squabble Duo,
+  Wake Up Words, Wake Up Verse Android pages) and the link on `/testers/android/` now go to
+  `groups.google.com/g/versagal-wakeup-testers/about`. The plain group link opened the message board, which
+  showed "requested URL was not found" to people not yet in the group, so they never saw Join group.
+
 ## December 12, 2026: VersaLink Keeper Android beta and test guide
 
 - New `/versalink/android/`, the same 3 steps as `/versaledger/android/` (join versagal-wakeup-testers,
