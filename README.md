@@ -1,5 +1,15 @@
 # VersaGal Digital website
 
+## December 20, 2026: VersaLink Keeper screenshots updated to 2.4
+
+- `/apps/versalink/`: the hero, the "A look inside" gallery, and the iPad image now use VersaLink Keeper 2.4
+  screens (the same captures as the App Store 2.4 submission, iOS build 11), showing Shelby the turtle, the
+  free-links meter, folder icons and colors, and the new header.
+- Gallery grew from 5 to 7 screens: Home, a folder, Favorites, Edit Folder, Add Link, Search, Link Details.
+- New files are `assets/screenshots/keeper24-*-{480,800}.webp` and `keeper24-ipad-{600,1000}.webp`; the old
+  `keeper-*` screenshot files were removed (nothing else referenced them). Folder feature copy mentions icons.
+- No other app's pages changed.
+
 ## December 14, 2026: Tester group links open the group's About page
 
 - Every "Join the tester group" button (Quick Splitter, VersaLedger, VersaLink, VersaTally, Versa Squabble Duo,
