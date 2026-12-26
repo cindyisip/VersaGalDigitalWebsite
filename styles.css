@@ -673,3 +673,14 @@ body.squabble-theme {
 .ledger-product-card .ledger-visual { background: linear-gradient(145deg, #ffe3d8, #ece7ff); }
 .ledger-product-card .ledger-visual img { width: min(50%, 150px); border-radius: 22%; box-shadow: 0 16px 40px rgba(91, 59, 232, .25); }
 .product-card.ledger-product-card .button.ledger-product-button { border-color: #d9431f; background: #d9431f; color: #ffffff; }
+
+/* VersaPep cards on Home and Apps: the app's cobalt and pale blue. */
+.app-home-card.pep-home-card, .product-card.pep-product-card { border-color: #cfdefa; background: linear-gradient(130deg, #ffffff, #ebf2ff); }
+.app-home-card.pep-home-card::after { background: #d3e2ff; }
+.pep-home-card h3, .pep-product-card h2 { color: #10132a; }
+.pep-home-card p, .pep-product-card p { color: #545a75; }
+.pep-home-card .text-link, .pep-product-card .product-links a { color: #2340d9; }
+.pep-badge { background: #d3e2ff; color: #1d3fae; }
+.pep-visual { background: linear-gradient(145deg, #ebf2ff, #d3e2ff); }
+.product-card.pep-product-card .pep-button { border-color: #2340d9; background: #2340d9; color: #fff; }
+.pep-fda strong { color: #b3261e; }

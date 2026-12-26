@@ -1,12 +1,18 @@
 # VersaGal Digital website
 
+## December 26, 2026: VersaPep on the Home and Apps pages
+
+- Home and Apps have a VersaPep card marked "In testing · iPhone & iPad", linked to `/apps/versapep/`, plus footer links and an
+  icon in the Apps shortcuts. No download link or release date.
+- Card styles (`.pep-*`) are at the end of `styles.css`, with a new `?v=` on these two pages.
+- **To do at the public launch:** `sitemap.xml`, store links and the "In testing" wording.
+
 ## December 26, 2026: VersaPep pages
 
 - New `/apps/versapep/` with `support/`, `faq/`, `privacy/` and `terms/`, for TestFlight and App Store Connect. The app is in
   testing on iPhone and iPad and has no store link yet.
 - Matches app build 5: entries stay on the phone, no account, no dose calculator. No delete-account page, because there are no accounts.
 - Styles are in `assets/versapep.css` (light and dark). The screenshots in `assets/versapep-screenshots/` use made-up entries.
-- **To do at the public launch:** the Home and Apps cards, `sitemap.xml`, store links and the "In testing" wording.
 
 ## December 20, 2026: VersaLink Keeper screenshots updated to 2.4
 
