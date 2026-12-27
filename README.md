@@ -1,5 +1,15 @@
 # VersaGal Digital website
 
+## December 27, 2026: VersaPep beta pages
+
+- New `/versapep/get/` (the "Join the beta" link: sends each phone to its test) and `/versapep/android/` (3 steps), modeled on
+  VersaLedger's. VersaPep has no server, so the links are constants in `versapep/get/index.html`, not a database switch.
+- Android is on Google Play **internal testing**, which takes email lists only. So step 1 is an email to support@, and each
+  address is added to the "VersaPep testers" list by hand. **To do:** when VersaPep moves to closed testing, change step 1 to the
+  shared Google Group and step 2 to `https://play.google.com/apps/testing/com.versagaldigital.versapep`.
+- iPhone says "coming soon". **To do:** fill in `TESTFLIGHT` in `versapep/get/index.html`, and the iPhone line on `/versapep/android/`.
+- VersaPep overview, FAQ, Privacy, Home and Apps now mention the Android test.
+
 ## December 26, 2026: VersaPep on the Home and Apps pages
 
 - Home and Apps have a VersaPep card marked "In testing · iPhone & iPad", linked to `/apps/versapep/`, plus footer links and an

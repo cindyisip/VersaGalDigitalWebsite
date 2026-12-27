@@ -71,3 +71,20 @@
   .pep-subnav nav { gap: 0 16px; }
   .pep-panel { padding: 24px; }
 }
+
+/* Join pages: /versapep/get/ and /versapep/android/ */
+.pep-join { min-height: calc(100vh - 77px); display: grid; place-items: center; padding: 40px 0 70px; }
+.pep-join-card { display: flex; flex-direction: column; gap: 10px; width: min(100%, 440px); padding: 34px 28px; border: 1px solid var(--line); border-radius: 22px; background: var(--pep-card); text-align: center; }
+.pep-join-icon { align-self: center; margin-bottom: 10px; }
+.pep-join-icon img { display: block; border-radius: 22%; }
+.pep-join-card h1 { margin: 0; font-size: 2rem; line-height: 1.15; letter-spacing: -.025em; }
+.pep-join-card p { margin: 0 0 12px; color: var(--muted); }
+.pep-join-card .button { width: 100%; }
+.pep-join-card .button[aria-disabled="true"] { border-color: var(--line); background: transparent; color: var(--muted); box-shadow: none; transform: none; }
+.pep-join-card .pep-join-small { margin: 0 0 6px; font-size: .9rem; }
+.pep-join-card .pep-join-small a { color: var(--plum-700); font-weight: 600; }
+.pep-steps { display: grid; gap: 14px; margin: 4px 0 12px; padding: 0; list-style: none; text-align: left; }
+.pep-steps li { padding: 16px; border: 1px solid var(--line); border-radius: 18px; }
+.pep-steps h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; font-size: 1.05rem; letter-spacing: 0; }
+.pep-steps p { font-size: .95rem; overflow-wrap: anywhere; }
+.pep-num { display: inline-grid; flex: none; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--lavender-200); color: var(--plum-700); font-weight: 700; }
