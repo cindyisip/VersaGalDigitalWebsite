@@ -7,7 +7,8 @@
 - Android is on Google Play **internal testing**, which takes email lists only. So step 1 is an email to support@, and each
   address is added to the "VersaPep testers" list by hand. **To do:** when VersaPep moves to closed testing, change step 1 to the
   shared Google Group and step 2 to `https://play.google.com/apps/testing/com.versagaldigital.versapep`.
-- iPhone says "coming soon". **To do:** fill in `TESTFLIGHT` in `versapep/get/index.html`, and the iPhone line on `/versapep/android/`.
+- iPhone opens the public TestFlight link (https://testflight.apple.com/join/v18ZYzER, "Friends" group, up to 100 testers). At launch, fill in
+  `APP_STORE` and `PLAY_STORE` in `versapep/get/index.html`.
 - VersaPep overview, FAQ, Privacy, Home and Apps now mention the Android test.
 
 ## December 26, 2026: VersaPep on the Home and Apps pages
